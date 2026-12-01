@@ -86,9 +86,3 @@ Landing page de uma consultoria imobiliária de Timon e Teresina, **projeto real
 ---
 
 <div align="center">
-
-### 🤝 Vamos conversar?
-
-Estou aberto a **oportunidades de estágio, projetos e colaborações** em desenvolvimento web. Se você tem uma ideia ou um problema para resolver, vou gostar de ajudar.
-
-[📧 E-mail](mailto:davisilvasoares1@gmail.com) · [💼 LinkedIn](https://www.linkedin.com/in/davi-silva-soares-469b9235b/)
